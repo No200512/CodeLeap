@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CodeLeap — Master Coding, Build Your Future</title>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet" />
+  <link href="styel.css" rel="stylesheet">
+</head>
+<body>
+
+  <!-- ════════════════════════════════════════
+       NAVBAR  (checkbox hack — zero JS)
+  ════════════════════════════════════════ -->
+  <input type="checkbox" id="nav-toggle" />
+
+  <nav>
+    <div class="container nav-inner">
+      <a href="#" class="logo">
+        <span class="logo-dot"></span>CodeLeap
+      </a>
+      <ul class="nav-links">
+        <li><a href="#courses">Courses</a></li>
+        <li><a href="#features">About</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+      </ul>
+      <a href="#courses" class="btn-primary">Get Started →</a>
+      <label for="nav-toggle" class="hamburger-label" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </label>
+    </div>
+  </nav>
+
+  <div class="mobile-nav">
+    <ul>
+      <li><a href="#courses">Courses</a></li>
+      <li><a href="#features">About</a></li>
+      <li><a href="#pricing">Pricing</a></li>
+    </ul>
+    <a href="#courses" class="btn-primary">Get Started →</a>
+  </div>
+
+  <!-- ════════════════════════════════════════
+       HERO
+  ════════════════════════════════════════ -->
+  <section class="hero">
+    <div class="container hero-grid">
+
+      <div class="hero-text">
+        <p class="hero-eyebrow">
+          <span class="hero-eyebrow-dot"></span>
+          Online learning for the next generation
+        </p>
+        <h1>Master <em>Coding,</em><br>Build Your Future</h1>
+        <p class="hero-desc">
+          Learn to code through hands-on projects guided by industry experts.
+          Go from zero to job-ready — at your own pace, from anywhere.
+        </p>
+        <div class="hero-cta">
+          <a href="#courses" class="btn-primary">Explore Courses →</a>
+          <a href="#features" class="btn-outline">How it Works</a>
+        </div>
+        <div class="hero-stats">
+          <div>
+            <div class="stat-num">24K+</div>
+            <div class="stat-label">Active Students</div>
+          </div>
+          <div>
+            <div class="stat-num">180+</div>
+            <div class="stat-label">Expert Courses</div>
+          </div>
+          <div>
+            <div class="stat-num">4.9★</div>
+            <div class="stat-label">Avg Rating</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="code-card">
+          <div class="code-card-header">
+            <div class="cc-dot r"></div>
+            <div class="cc-dot y"></div>
+            <div class="cc-dot g"></div>
+            <span class="code-file">lesson_01.py</span>
+          </div>
+          <div class="code-block">
+            <span class="kw">def</span> <span class="fn">greet_learner</span><span class="def">(name):</span><br>
+            &nbsp;&nbsp;<span class="cmt"># Your first function 🎉</span><br>
+            &nbsp;&nbsp;<span class="kw">return</span> <span class="str">f"Hello, {name}!"</span><br>
+            <br>
+            <span class="fn">learner</span><span class="def"> = </span><span class="str">"Future Dev"</span><br>
+            <span class="kw">print</span><span class="def">(</span><span class="fn">greet_learner</span><span class="def">(</span><span class="fn">learner</span><span class="def">))</span><br>
+            <br>
+            <span class="cmt"># Output:</span><br>
+            <span class="str">"Hello, Future Dev!"</span><span class="cursor"></span>
+          </div>
+          <div class="progress-wrap">
+            <div class="progress-bar">
+              <div class="progress-fill"></div>
+            </div>
+            <div class="progress-meta">
+              <span>Lesson 4 of 12</span>
+              <span>68% complete</span>
+            </div>
+          </div>
+          <div class="badge-float">🏆 Streak: 7 days</div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════
+       FEATURES
+  ════════════════════════════════════════ -->
+  <section class="features" id="features">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">Why CodeLeap</span>
+        <h2>Built for how developers actually learn</h2>
+        <p>Real projects, expert guidance, and flexible access so you can grow at your own pace.</p>
+      </div>
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon">🛠️</div>
+          <h3>Learn by Doing</h3>
+          <p>Every lesson includes a hands-on coding challenge. You'll build real projects from day one — not just watch videos.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🎓</div>
+          <h3>Expert Instructors</h3>
+          <p>Learn directly from senior engineers at top tech companies. Real mentorship, not just recorded lectures.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">♾️</div>
+          <h3>Lifetime Access</h3>
+          <p>Pay once, learn forever. Your courses are always there, including all future updates and new content.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════
+       FEATURED COURSES
+  ════════════════════════════════════════ -->
+  <section class="courses" id="courses">
+    <div class="container">
+      <div class="courses-header">
+        <div class="courses-header-text">
+          <span>Featured Courses</span>
+          <h2>Start building something real</h2>
+        </div>
+        <a href="#" class="btn-outline">View All Courses →</a>
+      </div>
+      <div class="courses-grid">
+
+        <div class="course-card">
+          <div class="course-thumb t-blue">
+            <span class="thumb-icon">⚛️</span>
+            <span class="course-level">Beginner</span>
+          </div>
+          <div class="course-body">
+            <h3>React for Beginners: Build Modern UIs</h3>
+            <div class="course-meta">
+              <span>Ahmed Karim</span>
+              <span class="meta-dot"></span>
+              <span>28 lessons</span>
+              <span class="meta-dot"></span>
+              <span>14h 30m</span>
+            </div>
+            <div class="course-footer">
+              <div>
+                <span class="stars">★★★★★</span>
+                <span class="rating-count">(1,204)</span>
+              </div>
+              <div class="price-wrap">
+                <span class="price-old">$99</span>
+                <span class="price">$49</span>
+              </div>
+            </div>
+            <a href="#" class="enroll-btn">Enroll Now</a>
+          </div>
+        </div>
+
+        <div class="course-card">
+          <div class="course-thumb t-teal">
+            <span class="thumb-icon">🐍</span>
+            <span class="course-level">Beginner</span>
+          </div>
+          <div class="course-body">
+            <h3>Python Fundamentals: Code Like a Pro</h3>
+            <div class="course-meta">
+              <span>Sara El-Sheikh</span>
+              <span class="meta-dot"></span>
+              <span>36 lessons</span>
+              <span class="meta-dot"></span>
+              <span>18h</span>
+            </div>
+            <div class="course-footer">
+              <div>
+                <span class="stars">★★★★★</span>
+                <span class="rating-count">(3,871)</span>
+              </div>
+              <div class="price-wrap">
+                <span class="price-old">$79</span>
+                <span class="price">$39</span>
+              </div>
+            </div>
+            <a href="#" class="enroll-btn">Enroll Now</a>
+          </div>
+        </div>
+
+        <div class="course-card">
+          <div class="course-thumb t-indigo">
+            <span class="thumb-icon">🗄️</span>
+            <span class="course-level">Intermediate</span>
+          </div>
+          <div class="course-body">
+            <h3>Full-Stack JS: APIs &amp; Databases</h3>
+            <div class="course-meta">
+              <span>Omar Nasser</span>
+              <span class="meta-dot"></span>
+              <span>42 lessons</span>
+              <span class="meta-dot"></span>
+              <span>22h</span>
+            </div>
+            <div class="course-footer">
+              <div>
+                <span class="stars">★★★★☆</span>
+                <span class="rating-count">(892)</span>
+              </div>
+              <div class="price-wrap">
+                <span class="price-old">$119</span>
+                <span class="price">$59</span>
+              </div>
+            </div>
+            <a href="#" class="enroll-btn">Enroll Now</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════
+       CTA BANNER
+  ════════════════════════════════════════ -->
+  <section class="cta-section" id="pricing">
+    <div class="container">
+      <div class="cta-inner">
+        <div class="cta-text">
+          <h2>Ready to write your first line of code?</h2>
+          <p>Join 24,000+ learners already building their future with CodeLeap.</p>
+        </div>
+        <div class="cta-actions">
+          <a href="#courses" class="btn-primary">Start for Free →</a>
+          <a href="#features" class="btn-outline">See Pricing</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════
+       FOOTER
+  ════════════════════════════════════════ -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#" class="logo">
+            <span class="logo-dot"></span>CodeLeap
+          </a>
+          <p>Empowering the next generation of developers through hands-on, expert-led learning.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Platform</h4>
+          <ul>
+            <li><a href="#">Courses</a></li>
+            <li><a href="#">Learning Paths</a></li>
+            <li><a href="#">Certificates</a></li>
+            <li><a href="#">Pricing</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Instructors</a></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Careers</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Support</h4>
+          <ul>
+            <li><a href="#">Help Center</a></li>
+            <li><a href="#">Community</a></li>
+            <li><a href="#">Contact</a></li>
+            <li><a href="#">Refund Policy</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 CodeLeap. All rights reserved.</p>
+        <div class="footer-legal">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Cookies</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
